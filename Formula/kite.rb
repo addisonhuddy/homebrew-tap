@@ -1,30 +1,30 @@
 class Kite < Formula
   desc "Small Kafka CLI for scripts, CI, and AI agents"
   homepage "https://github.com/addisonhuddy/kite"
-  version "0.6.1"
+  version "0.6.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/addisonhuddy/kite/releases/download/v0.6.1/kite-macos-aarch64"
-      sha256 "4edd00b7372a56e8f172626e8a447cf00739193313b44ebd88379af761cda684"
+      url "https://github.com/addisonhuddy/kite/releases/download/v0.6.2/kite-macos-aarch64"
+      sha256 "a08d943e9aa492d968176e175c600eec2f7414866b738287b464efaa94ec507d"
     end
 
     on_intel do
-      url "https://github.com/addisonhuddy/kite/releases/download/v0.6.1/kite-macos-x86_64"
-      sha256 "bd6e80b060e2edfc59ed46e8623340c778ba33d9c2ee9f96e2481549d1b089ea"
+      url "https://github.com/addisonhuddy/kite/releases/download/v0.6.2/kite-macos-x86_64"
+      sha256 "094a26a0fc2181c8466ca2841ff03678ce6d59e4bce78fa9e7ae2d95bf3c0034"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/addisonhuddy/kite/releases/download/v0.6.1/kite-linux-aarch64"
-      sha256 "2abeb942795a0f9aebbe681c539d14afecad53ebc8e68c9387c4f2bc547cd635"
+      url "https://github.com/addisonhuddy/kite/releases/download/v0.6.2/kite-linux-aarch64"
+      sha256 "9ffb3c7a52c0c41bbb87a5d36dbb90eaadf494172336d6956df35d5336e3757d"
     end
 
     on_intel do
-      url "https://github.com/addisonhuddy/kite/releases/download/v0.6.1/kite-linux-x86_64"
-      sha256 "78b19aecfb6f4d3be05c9e4adcb0dc3c2ae7d219c3913e5333531816ba4792e6"
+      url "https://github.com/addisonhuddy/kite/releases/download/v0.6.2/kite-linux-x86_64"
+      sha256 "1b7fb01a2374b7a798116f1c0180c52ce3212c546fb002cba7f49a0a169ed649"
     end
   end
 
